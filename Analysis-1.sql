@@ -1,0 +1,3 @@
+SHOW DATABASES;
+USE banking_risk;
+SHOW TABLES;
