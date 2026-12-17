@@ -49,11 +49,6 @@ Loan default and transaction analysis using SQL, Python (Pandas) and Power BI.
 
 **Suggestion:** apply extra checks to applicants with a credit score below 620 or a loan above three years of income.
 
-## Dashboard
-
-![Risk Overview](Images--BRA/risk_overview.png)
-
-![Transactions](Images--BRA/transactions.png)
 
 ## Folder structure
 
